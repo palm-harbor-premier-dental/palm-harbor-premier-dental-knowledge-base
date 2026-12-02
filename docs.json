@@ -7,8 +7,34 @@
     "light": "#3B9CD9",
     "dark": "#0B6BB3"
   },
+  "favicon": "/favicon.svg",
   "navigation": {
     "groups": [
+      {
+        "group": "General & Family Dentistry",
+        "pages": [
+          "adult-preventive-dental-care"
+        ]
+      },
+      {
+        "group": "Restorative Dentistry",
+        "pages": [
+          "inlays-and-onlays"
+        ]
+      },
+      {
+        "group": "More Topics",
+        "pages": [
+          "geriatric-dentistry",
+          "local-service-area"
+        ]
+      },
+      {
+        "group": "About",
+        "pages": [
+          "about-this-guide"
+        ]
+      },
       {
         "group": "Home",
         "pages": [
@@ -16,5 +42,8 @@
         ]
       }
     ]
+  },
+  "footer": {
+    "socials": {}
   }
 }
