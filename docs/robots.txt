@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://palm-harbor-premier-dental.github.io/palm-harbor-premier-dental-knowledge-base/sitemap.xml
