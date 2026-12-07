@@ -13,6 +13,7 @@
       {
         "group": "General & Family Dentistry",
         "pages": [
+          "preventive-dental-care",
           "adult-preventive-dental-care"
         ]
       },
@@ -20,6 +21,18 @@
         "group": "Restorative Dentistry",
         "pages": [
           "inlays-and-onlays"
+        ]
+      },
+      {
+        "group": "Orthodontics",
+        "pages": [
+          "comprehensive-orthodontics"
+        ]
+      },
+      {
+        "group": "Oral Surgery & Root Canals",
+        "pages": [
+          "periodontal-maintenance"
         ]
       },
       {
