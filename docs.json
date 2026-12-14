@@ -14,6 +14,7 @@
         "group": "General & Family Dentistry",
         "pages": [
           "preventive-dental-care",
+          "pediatric-dental-care",
           "adult-preventive-dental-care",
           "academy-of-general-dentistry"
         ]
@@ -21,6 +22,7 @@
       {
         "group": "Restorative Dentistry",
         "pages": [
+          "composite-fillings",
           "inlays-and-onlays"
         ]
       },
@@ -37,14 +39,22 @@
         ]
       },
       {
+        "group": "Dental Technology",
+        "pages": [
+          "digital-dental-radiography"
+        ]
+      },
+      {
         "group": "More Topics",
         "pages": [
+          "family-oral-health-education",
           "routine-dental-check-ups",
           "dental-health-maintenance-plans",
           "geriatric-dentistry",
           "intraoral-camera",
           "ultrasonic-scaler",
           "nti-device",
+          "halitosis",
           "american-dental-association",
           "local-service-area",
           "palm-harbor-premier-dental-reviews"
