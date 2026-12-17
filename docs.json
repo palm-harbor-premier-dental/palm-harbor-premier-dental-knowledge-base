@@ -16,6 +16,7 @@
           "preventive-dental-care",
           "pediatric-dental-care",
           "adult-preventive-dental-care",
+          "cavity-prevention",
           "academy-of-general-dentistry"
         ]
       },
@@ -35,7 +36,9 @@
       {
         "group": "Oral Surgery & Root Canals",
         "pages": [
-          "periodontal-maintenance"
+          "gum-health-assessment",
+          "periodontal-maintenance",
+          "nitrous-oxide-sedation"
         ]
       },
       {
