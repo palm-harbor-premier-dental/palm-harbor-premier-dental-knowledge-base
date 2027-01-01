@@ -23,20 +23,25 @@
       {
         "group": "Cosmetic Dentistry",
         "pages": [
-          "american-academy-of-cosmetic-dentistry"
+          "american-academy-of-cosmetic-dentistry",
+          "veneers-and-onlays"
         ]
       },
       {
         "group": "Restorative Dentistry",
         "pages": [
           "composite-fillings",
-          "inlays-and-onlays"
+          "inlays-and-onlays",
+          "full-mouth-reconstruction",
+          "ceramic-braces"
         ]
       },
       {
         "group": "Orthodontics",
         "pages": [
-          "comprehensive-orthodontics"
+          "comprehensive-orthodontics",
+          "lingual-braces",
+          "orthodontic-appliances"
         ]
       },
       {
@@ -74,6 +79,9 @@
           "halitosis",
           "american-dental-association",
           "local-service-area",
+          "gingival-sculpting",
+          "enamel-shaping",
+          "microabrasion",
           "cadcam-dentistry",
           "palm-harbor-premier-dental-reviews"
         ]
